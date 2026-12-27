@@ -21,7 +21,7 @@ There are two ways to get it. Both contain the same two files.
 | File | Contents |
 |---|---|
 | [`NSWP4TC.COM`](NSWP4TC.COM) | the program |
-| [`README.ASC`](README.ASC) | the manual, formatted for the 40-column screen |
+| [`README.ASC`](manual/README.ASC) | the manual, formatted for the 40-column screen |
 
 Open each file on GitHub and click **Download raw file**. Then copy both to an Einstein disk or into a disk image with the tool you normally use. Transfer them as binary files, without any conversion.
 
