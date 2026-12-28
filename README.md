@@ -283,7 +283,7 @@ NSWP4TC is based on the NSWP version of 26 May 1983. The main changes:
 The complete source is in [`NSWP4TC.ASM`](NSWP4TC.ASM). It is a single file in 8080 assembler with an origin of `100H`. You do not need it to use the program.
 
 - The code is derived from a disassembly of the 1983 NSWP program. Labels such as `L0271` or `V1A80` show the address in the original.
-- The comments are in German.
+- The comments are in English.
 - The Einstein ROM (MOS) is called with `RST 8` followed by the function number, written as `DB 0CFH,158`.
 - `NSWP4TC.COM` was built with a small assembler of our own. The source has not been tested with other assemblers such as ASM or M80, so small changes may be needed.
 
